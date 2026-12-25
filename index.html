@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lights Out Below</title>
+<meta name="description" content="Light six lanterns. Don't look at the Foreman. A short horror game in your browser.">
+<meta property="og:title" content="Lights Out Below">
+<meta property="og:description" content="Light six lanterns. Don't look at the Foreman.">
+<meta property="og:image" content="https://kiddeke.github.io/lights-out-below/assets/logo.png">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+<canvas id="grain" width="480" height="270" aria-hidden="true"></canvas>
+<div id="vignette" aria-hidden="true"></div>
+
+<div id="hud">
+  <div id="lanterns" role="img"></div>
+  <div class="lamp-meter">Lamp <span class="bar"><b id="battery"></b></span></div>
+  <p id="message" role="status"></p>
+  <p id="caption"></p>
+  <div id="stamina-bar" class="bar"><b id="stamina"></b></div>
+</div>
+
+<main id="menu" class="screen">
+  <h1><img src="assets/logo.svg" alt="Lights Out Below"></h1>
+  <p class="lead">Light six lanterns. Ride the lift out. Don't look at the Foreman.</p>
+  <button id="play">Go down</button>
+  <p class="keys desktop"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> move <kbd>Mouse</kbd> look <kbd>Shift</kbd> run <kbd>Esc</kbd> pause</p>
+  <p class="keys mobile">Left thumb to move, push further to run. Right thumb to look.</p>
+  <div class="options">
+    <label>Volume <input id="volume" type="range" min="0" max="100" value="80"></label>
+    <label><input id="captions" type="checkbox" checked> Sound captions</label>
+    <label><input id="calm" type="checkbox"> Less flashing and shaking</label>
+  </div>
+  <p class="warn">Wear headphones. Contains jump scares, loud sounds and flickering light.</p>
+</main>
+
+<section id="pause" class="screen" hidden>
+  <h2>Paused</h2>
+  <p class="lead">He's waiting. Politely.</p>
+  <button id="resume">Keep going</button>
+</section>
+
+<section id="end" class="screen" hidden>
+  <h2 id="end-title"></h2>
+  <p id="end-text" class="lead"></p>
+  <p id="end-stats"></p>
+  <button id="again"></button>
+</section>
+<script src="dist/game.js"></script>
+</body>
+</html>

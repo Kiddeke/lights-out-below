@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+<radialGradient id="halo"><stop offset="0" stop-color="#ff9a3c" stop-opacity=".6"/><stop offset="1" stop-color="#ff7a1a" stop-opacity="0"/></radialGradient>
+<radialGradient id="flame" cy=".55"><stop offset="0" stop-color="#ffdf9e"/><stop offset=".6" stop-color="#ff9a35"/><stop offset="1" stop-color="#8a3208"/></radialGradient>
+<linearGradient id="sink" x1="0" y1="250" x2="0" y2="465" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e6dcc8"/><stop offset=".5" stop-color="#b8a78c"/><stop offset="1" stop-color="#3a2c20"/></linearGradient>
+</defs>
+<style>.f{animation:f 5s infinite}@keyframes f{0%,60%,66%,72%,100%{opacity:1}63%{opacity:.35}69%{opacity:.55}}@media(prefers-reduced-motion:reduce){.f{animation:none}}</style><rect width="512" height="512" rx="96" fill="#0a0807"/><g transform="translate(256 272) scale(1.35)"><g stroke-linejoin="round" stroke-linecap="round">
+<circle class="f" r="235" fill="url(#halo)"/>
+<path d="M-58 -112C-62 -196 62 -196 58 -112" fill="none" stroke="#7c6a52" stroke-width="10"/>
+<path class="f" d="M-68 -84C-98 -30 -98 50 -72 98H72C98 50 98 -30 68 -84Z" fill="url(#flame)"/>
+<path d="M-46 98C-44 74 -22 70 -17 58H17C22 70 44 74 46 98Z" fill="#1b110b"/>
+<path d="M0 -62C36 -62 44 -34 41 -2C38 34 20 64 0 64C-20 64 -38 34 -41 -2C-44 -34 -36 -62 0 -62Z" fill="#f1e9da"/>
+<path d="M-29 -8C-24 -19 -11 -17 -8 -5C-12 5 -25 5 -29 -8ZM29 -8C24 -19 11 -17 8 -5C12 5 25 5 29 -8Z" fill="#a8977f" opacity=".6"/>
+<path d="M-60 -34C-50 -84 50 -84 60 -34C30 -44 -30 -44 -60 -34Z" fill="#1b110b"/>
+<circle cy="-58" r="9" fill="#ffe9bd" class="f"/>
+<path d="M-68 -84C-98 -30 -98 50 -72 98M68 -84C98 -30 98 50 72 98" fill="none" stroke="#7c6a52" stroke-width="9"/>
+<path d="M-40 -124H40L74 -84H-74ZM-82 96H82L92 134H-92Z" fill="#4b3d2e" stroke="#7c6a52" stroke-width="7"/>
+</g></g>
+</svg>
